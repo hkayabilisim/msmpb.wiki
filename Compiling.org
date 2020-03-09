@@ -1,0 +1,20 @@
+If you have a C compiler and the FFTW3 library, then it should be enough to issue the following command under src folder.
+
+#+BEGIN_EXAMPLE
+git clone https://github.com/hkayabilisim/msmpb.git
+cd msmpb/src
+gcc -O2 msmpb.c forcefield?.c -lfftw3 -lm -o msmpb
+#+END_EXAMPLE
+
+Then you will have "msmpb" executable binary in the same folder. You can move it to your favorite location.
+
+* Optional
+The repository also contains a vanilla version of Particle Mesh Ewald (PME). To compile it:
+
+#+BEGIN_EXAMPLE
+git clone https://github.com/hkayabilisim/msmpb.git
+cd msmpb/src
+gcc -O2 pme.c pme?.c -lfftw3 -lm -o pme
+#+END_EXAMPLE
+
+Then you will have "pme" binary in the src folder. Similarly you can move it you favorite location.
