@@ -1,0 +1,13 @@
+The datasets are contained in data folder. 
+
+|Dataset     |N    |Simulation Box|Charges       |Net Charge|
+|CsClN2      |2    |1 x 1 x 1     |{1,-1}        |0|
+|CsClN16     |16   |2 x 2 x 2     |{1,-1}        |0|
+|CsClN128    |128  |4 x 4 x 4     |{1,-1}        |0|
+|NaClN8      |8    |2 x 2 x 2     |{1,-1}        |0|
+|NaClN64     |64   |4 x 4 x 4     |{1,-1}        |0|
+|NaClN512    |512  |8 x 8 x 8     |{1,-1}        |0|
+|changaN8    |8    |1 x 1 x 1     |{9.993093e-06}|    8 x 9.993093e-06|
+|changaN64   |64   |1 x 1 x 1     |{9.993093e-06}|   64 x 9.993093e-06|
+|changaN512  |512  |1 x 1 x 1     |{9.993093e-06}|  512 x 9.993093e-06|
+|changaN30000|30000|1 x 1 x 1     |{9.993093e-06}|30000 x 9.993093e-06|
