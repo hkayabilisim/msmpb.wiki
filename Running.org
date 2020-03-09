@@ -1,0 +1,7 @@
+If you successfully compiled MSMPB and optionally PME, then you can give a test run by using the provided datasets under data folder. Let's test NaCl N=8 case. 
+
+#+BEGIN_EXAMPLE
+./msmpb ../data/NaClN8
+#+END_EXAMPLE
+
+Please note that, you don't explicitly specify ".ini" extension on the command line so that the program finds the configuration file by appending ".ini" to the input. 
