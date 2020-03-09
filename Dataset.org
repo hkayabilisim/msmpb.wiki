@@ -1,4 +1,4 @@
-The datasets are contained in data folder. 
+A quick look at the particle configurations in the data folder:
 
 |Dataset     |N    |Simulation Box|Charges       |Net Charge|
 |CsClN2      |2    |1 x 1 x 1     |{1,-1}        |0|
@@ -7,7 +7,15 @@ The datasets are contained in data folder.
 |NaClN8      |8    |2 x 2 x 2     |{1,-1}        |0|
 |NaClN64     |64   |4 x 4 x 4     |{1,-1}        |0|
 |NaClN512    |512  |8 x 8 x 8     |{1,-1}        |0|
+|spceN300    |300  |20x20x20      |{-0.84760,0.42380}|0|
+|spceN600    |600  |20x20x20      |{-0.84760,0.42380}|0|
+|spceN900    |900  |20x20x20      |{-0.84760,0.42380}|0|
+|spceN2250   |2250 |30x30x30      |{-0.84760,0.42380}|0|
+|Box44       |65850|88x88x88      |{-0.834,0.417}|0|
 |changaN8    |8    |1 x 1 x 1     |{9.993093e-06}|    8 x 9.993093e-06|
 |changaN64   |64   |1 x 1 x 1     |{9.993093e-06}|   64 x 9.993093e-06|
 |changaN512  |512  |1 x 1 x 1     |{9.993093e-06}|  512 x 9.993093e-06|
 |changaN30000|30000|1 x 1 x 1     |{9.993093e-06}|30000 x 9.993093e-06|
+
+CsCl (Caesium Chloride) and NaCl (Sodium Chloride) are examples of crystal structures where atoms are located at grid points. SPCE datasets are SPC/E water reference configurations used by  [[https://www.nist.gov/mml/csd/chemical-informatics-research-group/spce-water-reference-calculations-10a-cutoff][NIST]]. The original dataset is [[https://www.nist.gov/document/spcesampleconfigurations-targz][here]]. Box44, which is the largest dataset in the repository, is another water benchmark. Changa is the only dataset with non-zero net charge. In fact the particles in these datasets are not charges but masses and they are subsets of a simulation carried out by a cosmology simulation software [[https://github.com/N-BodyShop/changa/wiki/ChaNGa][ChaNGa]]. changaN30000 is created from [[https://github.com/N-BodyShop/tests/blob/master/forces/lambs.00200_subsamp_30K][here]] whereas the smaller ones are random subsets of N=30000 case. In all changa cases, the mass locations are random in unit cube.
+
