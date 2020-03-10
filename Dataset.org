@@ -19,3 +19,41 @@ A quick look at the particle configurations in the data folder:
 
 CsCl (Caesium Chloride) and NaCl (Sodium Chloride) are examples of crystal structures where atoms are located at grid points. SPCE datasets are SPC/E water reference configurations used by  [[https://www.nist.gov/mml/csd/chemical-informatics-research-group/spce-water-reference-calculations-10a-cutoff][NIST]]. The original dataset is [[https://www.nist.gov/document/spcesampleconfigurations-targz][here]]. Box44, which is the largest dataset in the repository, is another water benchmark. Changa is the only dataset with non-zero net charge. In fact the particles in these datasets are not charges but masses and they are subsets of a simulation carried out by a cosmology simulation software [[https://github.com/N-BodyShop/changa/wiki/ChaNGa][ChaNGa]]. changaN30000 is created from [[https://github.com/N-BodyShop/tests/blob/master/forces/lambs.00200_subsamp_30K][here]] whereas the smaller ones are random subsets of N=30000 case. In all changa cases, the mass locations are random in unit cube.
 
+** INI files
+The particle configuration of each dataset are store in "*.ini" text files.
+
+#+BEGIN_EXAMPLE
+msmpb/data$ ls *.ini
+Box44.ini         changaN8.ini  NaClN512.ini   spceN300.ini
+changaN30000.ini  CsClN128.ini  NaClN64.ini    spceN600.ini
+changaN512.ini    CsClN16.ini   NaClN8.ini     spceN900.ini
+changaN64.ini     CsClN2.ini    spceN2250.ini
+#+END_EXAMPLE
+
+The very first line of *.ini files describe the vectors spanning the simulation box: a1x a2y a3z a2x a2y a2z a3x a3y a3z.
+In the example below, a1=[2 0 0], a2=[0 2 0], and a3=[0 0 2].
+The second line is the number of particles in the files.
+Starting from the third line, the charge, x,y,z locations, mass and x,y,z velocities of each particle is defined.
+
+#+BEGIN_EXAMPLE
+msmpb/data$ cat NaClN8.ini 
+2 0 0 0 2 0 0 0 2
+8
++1 0.00 0.00 0.00 22.99 0 0 0
+-1 0.00 0.00 1.00 35.45 0 0 0
+-1 0.00 1.00 0.00 35.45 0 0 0
+...
+#+END_EXAMPLE
+
+** POT files
+In addition to *.ini files, you can find reference potential energies in *.pot files which are calculated by running PME under high accuracy settings. However an exception is made for crystal datasets NaCl and CsCl because their theoretical potential energies are already knows. For instance for NaCl, the true potential energy is (N/2)*Madelung Constant and the constant is known in high precision [[http://oeis.org/A085469][here]] and [[https://en.wikipedia.org/wiki/Madelung_constant][here]].
+
+#+BEGIN_EXAMPLE
+msmpb/data$ ls *.pot
+Box44.pot         changaN8.pot  NaClN512.pot   spceN300.pot
+changaN30000.pot  CsClN128.pot  NaClN64.pot    spceN600.pot
+changaN512.pot    CsClN16.pot   NaClN8.pot     spceN900.pot
+changaN64.pot     CsClN2.pot    spceN2250.pot
+msmpb/data$ cat NaClN8.pot 
+-6.9902583785327286
+#+END_EXAMPLE
