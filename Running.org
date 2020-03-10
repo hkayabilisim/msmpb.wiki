@@ -29,22 +29,27 @@ ferrorestMoore                 :    2.9875380562780838e-03
 forceerror                     :    1.0339334193182497e-03
 forcermserror                  :    4.1705256114758001e-04
 poterror                       :    2.7030431837686334e-05
+
 msmpb/src$ ls msmpb.???
 msmpb.acc  msmpb.pot
+
 msmpb/src$ head -5 msmpb.acc 
 65850
 -0.2939768374105212      
 -0.4038206943270905      
 -0.2473529604133649      
 -0.0941388097759588      
+
 msmpb/src$ head -5 msmpb.pot
   -1.3832381991388820e+04
+
 msmpb/src$ head -5 ../data/Box44.acc 
 65850
 -0.2939820613503923      
 -0.4038180329115590      
 -0.2472801126006630      
 -0.0942437944825589      
+
 msmpb/src$ head -5 ../data/Box44.pot
   -1.3832008106236526e+04
 #+END_EXAMPLE
