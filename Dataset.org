@@ -46,7 +46,7 @@ msmpb/data$ cat NaClN8.ini
 #+END_EXAMPLE
 
 ** POT files
-In addition to *.ini files, you can find reference potential energies in *.pot files which are calculated by running PME under high accuracy settings. However an exception is made for crystal datasets NaCl and CsCl because their theoretical potential energies are already knows. For instance for NaCl, the true potential energy is (N/2)*Madelung Constant and the constant is known in high precision [[http://oeis.org/A085469][here]] and [[https://en.wikipedia.org/wiki/Madelung_constant][here]].
+In addition to *.ini files, you can find reference potential energies in *.pot files which are calculated by running PME under high accuracy settings. However an exception is made for crystal datasets NaCl and CsCl because their theoretical potential energies are already known. For instance for NaCl, the true potential energy is (N/2)*Madelung Constant and the constant is known in high precision [[http://oeis.org/A085469][here]] and [[https://en.wikipedia.org/wiki/Madelung_constant][here]].
 
 #+BEGIN_EXAMPLE
 msmpb/data$ ls *.pot
@@ -56,4 +56,20 @@ changaN512.pot    CsClN16.pot   NaClN8.pot     spceN900.pot
 changaN64.pot     CsClN2.pot    spceN2250.pot
 msmpb/data$ cat NaClN8.pot 
 -6.9902583785327286
+#+END_EXAMPLE
+
+** ACC files
+Lastly you'll see *.acc files under data folder. These are acceleration vectors calculated by running PME under high security settings. The format of this file is borrowed from [[https://github.com/N-BodyShop/tests][this repository]] where it starts with the number of particles. Then it lists the x-coordinates of force vectors of all particles. It then moves on y and x-coordinates. The number of lines in *.acc files is 3N+1 in total.
+
+#+BEGIN_EXAMPLE
+msmpb/data$ ls *.acc           
+Box44.acc         changaN64.acc  CsClN16.acc   NaClN64.acc    spceN300.acc
+changaN30000.acc  changaN8.acc   CsClN2.acc    NaClN8.acc     spceN600.acc
+changaN512.acc    CsClN128.acc   NaClN512.acc  spceN2250.acc  spceN900.acc
+msmpb/data$ head -5 changaN30000.acc 
+30000
+-8.1557925716566082
+-0.6384900064301086
+0.1918380544345122
+0.4300409171315862    
 #+END_EXAMPLE
