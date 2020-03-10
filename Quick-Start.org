@@ -1,6 +1,6 @@
-Multilevel Summation for Periodic Electrostatics with B-splines
+Multilevel Summation for Periodic Electrostatics with B-splines.
 
-** Quick install
+** Quick Start
 
 #+BEGIN_EXAMPLE
 $ git clone https://github.com/hkayabilisim/msmpb.git
