@@ -1,4 +1,5 @@
-Multilevel Summation for Periodic Electrostatics with B-splines.
+"Multilevel Summation for Periodic Electrostatics with B-splines" is a a follow-up study of 
+[[https://aip.scitation.org/doi/abs/10.1063/1.4943868][Multilevel summation with B-spline interpolation for pairwise interactions in molecular dynamics simulations]] and this wiki page shows how to use the software developed in the study.
 
 ** Quick Start
 
