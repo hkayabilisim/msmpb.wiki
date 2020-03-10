@@ -1,4 +1,15 @@
-Welcome to the msmpb wiki!
+Multilevel Summation for Periodic Electrostatics with B-splines
+
+** Quick install
+
+#+BEGIN_EXAMPLE
+$ git clone https://github.com/hkayabilisim/msmpb.git
+$ cd msmpb/src
+$ make
+$ make demo
+#+END_EXAMPLE
+
+
 
 
 
