@@ -15,3 +15,16 @@ utotal                         : -6.9896107629209219e+00
 ...
 poterror                       :    9.2645446954514826e-05
 #+END_EXAMPLE
+
+** Output files
+In addition to the standard output, the program also creates two outputfiles: msmpb.pot and msmpb.acc. As you may guess, the first one is total potential energy calculated by the program whereas the second contains the accelerations vectors.
+
+#+BEGIN_EXAMPLE
+msmpb/src$ ls msmpb.???
+msmpb.acc  msmpb.pot
+msmpb/src$ head -2 msmpb.acc 
+8
+0.0000000000000001       
+msmpb/src$ head -2 msmpb.pot 
+  -6.9896107629209219e+00
+#+END_EXAMPLE
