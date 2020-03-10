@@ -17,14 +17,34 @@ poterror                       :    9.2645446954514826e-05
 #+END_EXAMPLE
 
 ** Output files
-In addition to the standard output, the program also creates two outputfiles: msmpb.pot and msmpb.acc. As you may guess, the first one is total potential energy calculated by the program whereas the second contains the accelerations vectors.
+In addition to the standard output, the program also creates two outputfiles: msmpb.pot and msmpb.acc. As you may guess, the first one is total potential energy calculated by the program whereas the second contains the accelerations vectors. In the following example, as soon as the program is run on Box44, the two files emerged. If you look at the contents of these files and compare them with Box44.acc and Box44.pot files, you should see similar values. In fact, the program itself does an internal check to see how close it determined the potential energy and forces. If you look at the last lines of standard output of the program, you can see different error calculations. 
 
 #+BEGIN_EXAMPLE
+$ ./msmpb ../data/Box44
+... Suppressing output ...
+utotal                         : -1.3832381991388820e+04
+ferror                         :    1.5658121777969766e-04
+ferrorest                      :    9.4296657712501009e-02
+ferrorestMoore                 :    2.9875380562780838e-03
+forceerror                     :    1.0339334193182497e-03
+forcermserror                  :    4.1705256114758001e-04
+poterror                       :    2.7030431837686334e-05
 msmpb/src$ ls msmpb.???
 msmpb.acc  msmpb.pot
-msmpb/src$ head -2 msmpb.acc 
-8
-0.0000000000000001       
-msmpb/src$ head -2 msmpb.pot 
-  -6.9896107629209219e+00
+msmpb/src$ head -5 msmpb.acc 
+65850
+-0.2939768374105212      
+-0.4038206943270905      
+-0.2473529604133649      
+-0.0941388097759588      
+msmpb/src$ head -5 msmpb.pot
+  -1.3832381991388820e+04
+msmpb/src$ head -5 ../data/Box44.acc 
+65850
+-0.2939820613503923      
+-0.4038180329115590      
+-0.2472801126006630      
+-0.0942437944825589      
+msmpb/src$ head -5 ../data/Box44.pot
+  -1.3832008106236526e+04
 #+END_EXAMPLE
