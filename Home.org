@@ -1,3 +1,6 @@
+The program *msmpb* is a set of C functions for calculating electrostatic energy and forces, assuming periodicity. It has the option of using an Fast Fourier Transform (FFT) for the long-range interactions (at the top-level). To use this feature, first, install [[http://www.fftw.org/][fftw3]]. If installed, compile the *msmpb* source code with =-lfftw3=, otherwise, with =-DNOFFT=. Sample driver can be found *here*, with sample input file *here*. More details on usage are given below:
+
+
 "Multilevel Summation for Periodic Electrostatics with B-splines" is a follow-up study of 
 [[https://aip.scitation.org/doi/abs/10.1063/1.4943868][Multilevel summation with B-spline interpolation for pairwise interactions in molecular dynamics simulations]] and this wiki page shows how to use the software developed in the study.
 
