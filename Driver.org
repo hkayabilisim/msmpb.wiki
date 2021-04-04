@@ -1,0 +1,6 @@
+* Initialization
+Begin by invoking the function
+
+=FF *FF_new(int N, double *charge, double edges[3][3]);=
+
+which returns an opaque pointer to a "force-field object", which provides storage for values that would be reused if the energy and force evaluations are performed repeatedly for different particle configurations. For this purpose, provide the number of particles =N=, a =charge= array, and the =edges= that define the parallelepiped that constitutes the basic periodic cell. Each column of the =edges= array defines a vector along an edge of the box, assuming that a corner of the box is the origin.
