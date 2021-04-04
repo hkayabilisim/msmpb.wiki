@@ -1,6 +1,35 @@
+The program *msmpb* is a set of C functions for calculating electrostatic energy and forces, assuming periodicity. It has the option of using an Fast Fourier Transform (FFT) for the long-range interactions (at the top-level). To use this feature, first, install [[http://www.fftw.org/][fftw3]]. If installed, compile the *msmpb* source code with =-lfftw3=, otherwise, with =-DNOFFT=. Sample driver can be found *here*, with sample input file *here*. More details on usage are given below:
+
 * Initialization
 Begin by invoking the function
 
 =FF *FF_new(int N, double *charge, double edges[3][3]);=
 
 which returns an opaque pointer to a "force-field object", which provides storage for values that would be reused if the energy and force evaluations are performed repeatedly for different particle configurations. For this purpose, provide the number of particles =N=, a =charge= array, and the =edges= that define the parallelepiped that constitutes the basic periodic cell. Each column of the =edges= array defines a vector along an edge of the box, assuming that a corner of the box is the origin.
+
+* Setting parameters
+Parameters that control accuracy and performance can optionally be set by functions, which may be called in any order.
+** Estimated relative force
+The function =void FF_set_estErr(FF *ff, double estErr);= can set the value of =estErr=. Its default value is 0.001.
+The short-range cutoff (upon which the high-level cutoffs depend)
+is chosen so that the estimated relative force error is =estErr=.
+Relative force error is defined using a reference force,
+which is an estimate of the average magnitude
+of the force between "adjacent" particles.
+
+** Cutoff
+The function =void FF_set_cutoff(FF *ff, double cutoff);=
+can set the value of the short-range cutoff, overriding
+the value determined by =estErr=.
+
+** Order of accuracy
+The function =void FF_set_orderAcc(FF *ff, int orderAcc);=
+can set the order of accuracy, which can be 4, 6, 8, or 10.
+The default is to choose the order automatically,
+to maximize accuracy if =FF_set_cutoff= is invoked
+and to minimize computing time otherwise.
+
+** Selection of FFT
+The function =void FF_set_FFT(FF *ff, bool FFT);=
+can select whether or not to use an FFT.
+The default value of is =true=.
