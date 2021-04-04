@@ -33,3 +33,18 @@ and to minimize computing time otherwise.
 The function =void FF_set_FFT(FF *ff, bool FFT);=
 can select whether or not to use an FFT.
 The default value of is =true=.
+
+** Top-level grid size
+The function =void FF_set_topGridDim(FF *ff, int topGridDim[3]);=
+can set the dimensions of the coarsest grid.
+The default is to choose them automatically to minimize computing time
+(without compromising accuracy).
+
+** The number of levels
+The function =void FF_set_maxLevel(FF *ff, int maxLevel);=
+can set the number of grid levels.
+The default value of =maxLevel= is 1
+if =FFT= is set to =true=, either explicitly or by default,
+or  if =FF_set_topGridDim= is used. 
+Otherwise, the default is to choose =maxLevel= automatically
+to minimize computing time (without compromising accuracy).
