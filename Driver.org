@@ -81,7 +81,7 @@ Energy is in units of [q]^2/[r] and force in units of [q]^2/[r]^2
 where [q] is the unit of the charges and [r] is the unit of the position components.
 
 * Rebuilding
-If the =edges= change "too much", call =void FF_rebuild(FF *ff, double edges[3][3], double (*position)[3]);=
+If the =edges= change "too much", call =void FF_rebuild(FF *ff, double edges[3][3], double (*position)[3], double margin);=
 
 * Terminating
 The simulation is terminated by
