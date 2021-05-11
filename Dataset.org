@@ -1,4 +1,4 @@
-A quick look at the particle configurations in the data folder:
+Under the *data* folder you can find sample particle configurations:
 
 |Dataset     |N    |Simulation Box|Charges       |Net Charge|
 |CsClN2      |2    |1 x 1 x 1     |{1,-1}        |0|
