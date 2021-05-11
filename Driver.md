@@ -47,7 +47,7 @@ $ ./msmpb ../data/Box44
 "potabserror" :     3423.8176913878269261
 }
 ```
-For the definition of data files and the explanation of the extensions ini/acc/pot please read [Dataset](https://github.com/hkayabilisim/msmpb/wiki/Dataset) page. The msmpb driver produces a JSON output so that the output can be parsed easily especially when working with Python scripts. To obtain the same result with the simple driver example, let's provide the same interface parameters on the command-line and filter the output. 
+For the definition of data files and the explanation of the extensions ini/acc/pot please read [Dataset](https://github.com/hkayabilisim/msmpb/wiki/Dataset) page. The msmpb driver produces a JSON output so that the output can be parsed easily especially when working with Python scripts. To obtain the same potential energy with the simple driver example, let's provide the same interface parameters on the command-line and filter the output. 
 ```
 $ ./msmpb ../data/Box44 --a0 4 --nu 10 -M 75 -L 1 | grep utotal
 "utotal" : -1.4286761536705160e+04,
