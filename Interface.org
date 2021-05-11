@@ -1,11 +1,11 @@
-The program *msmpb* is a set of C functions for calculating electrostatic energy and forces, assuming periodicity. It has the option of using an Fast Fourier Transform (FFT) for the long-range interactions (at the top-level). To use this feature, first, install [[http://www.fftw.org/][fftw3]]. If installed, compile the *msmpb* source code with =-lfftw3=, otherwise, with =-DNOFFT=. Sample driver can be found *here*, with sample input file *here*. More details on usage are given below:
+Our periodic MSM implementation is composed of three files: *forcefield.h*, *forcefield0.c*, and *forcefield1.c*. To use it in your own program you should include *forcefield.h* and link the other two files. Looking at [[https://github.com/hkayabilisim/msmpb/blob/master/code/Makefile][Makefile]] and [[https://github.com/hkayabilisim/msmpb/blob/master/code/example.c][example.c]] will you the idea. Here, I would like to summarize the interface mechanism. 
 
 * Initialization
 Begin by invoking the function
 
-=FF *FF_new(int N, double *charge, double edges[3][3]);=
+=FF *FF_new(int N, double *charge);=
 
-which returns an opaque pointer to a "force-field object", which provides storage for values that would be reused if the energy and force evaluations are performed repeatedly for different particle configurations. For this purpose, provide the number of particles =N=, a =charge= array, and the =edges= that define the parallelepiped that constitutes the basic periodic cell. Each column of the =edges= array defines a vector along an edge of the box, assuming that a corner of the box is the origin.
+which returns an opaque pointer to a "force-field object", which provides storage for values that would be reused if the energy and force evaluations are performed repeatedly for different particle configurations. For this purpose, provide the number of particles =N=, and the =charge= array.
 
 * Setting parameters
 Parameters that control accuracy and performance can optionally be set by functions, which may be called in any order.
@@ -52,14 +52,13 @@ to minimize computing time (without compromising accuracy).
 * Building
 After explicitly or implicitly setting the parameters,
 call the function =void FF_build(FF *ff, int N, double (*position)[3], double edges[3][3], double margin);=
-to calculate values for the object =*ff=. For this purpose, provide the number of particles =N=, positions, the =edges=
+to calculate values for the object =*ff=. For this purpose, provide the number of particles =N=, =position=, the =edges=
 that define the parallelepiped that constitutes the basic periodic cell and =margin=.
 Each column of the array =edges= defines a vector along an edge of the box, 
 assuming that a corner of the box is the origin.
 After performing the =build= operation on the object =*ff=,
 there must be no calls to the =FF_set_= functions. The =margin= is added to the cutoff in the neighbor-list calculation 
 so that the list is not calculated every time step. In this way, neighbor list need to be calculated only if one of the particles moves more than half of the =margin=.
-
 
 * Getting the parameters
 For each =FF_set_= function, there is a corresponding =FF_get_= function that returns the parameter value: 
