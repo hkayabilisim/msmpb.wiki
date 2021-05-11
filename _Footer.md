@@ -1,1 +1,1 @@
-Multilevel summation for periodic electrostatics using B-splines
+[Multilevel summation for periodic electrostatics using B-splines](https://doi.org/10.1063/5.0040925), H. Kaya, DJ. Hardy, RD. Skeel, J. Chem. Phys. 154, 144105 (2021)
