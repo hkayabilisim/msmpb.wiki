@@ -37,7 +37,8 @@ Similar to NaCl, Madelung constant for CsCl can be found
 $ ./msmpb ../data/CsClN2 --a0 64   --nu 10   | grep '"utotal"'
 "utotal" : -2.0353615082744909e+00,
 ```
-Since there are already two ions in CsClN2 data, *utotal* is the Madelung constant as it agrees with the published value [here](https://www.researchgate.net/journal/Journal-of-Mathematical-Chemistry-1572-8897/publication/284219270_Computation_of_the_Madelung_constant_for_hypercubic_crystal_structures_in_any_dimension/links/5fbe930c92851c933f5c29aa/Computation-of-the-Madelung-constant-for-hypercubic-crystal-structures-in-any-dimension.pdf?_sg%5B0%5D=0bVvCczEEai6qiFCPYDw_6I0x5pX3oIBcr0TIHrwiAiOuKnu-VpT0EfuLQbcNG34YP25sNjKV3Pz-9z2FAFUoA.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_sg%5B1%5D=ipqEz_CNkHZPsP3BqfBZRJ0_Qd2GVXutin-BXqfu6eo08PtFN26t5FCWgcf8ENiME3uFEy2Q0q6ghzSKckedGM9k6YepCrISWHlhXQmGRDs7.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_iepl=)
+Since there are already two ions in CsClN2 data, *utotal* is the Madelung constant as it agrees with the published value [here (page 745)](https://www.researchgate.net/journal/Journal-of-Mathematical-Chemistry-1572-8897/publication/284219270_Computation_of_the_Madelung_constant_for_hypercubic_crystal_structures_in_any_dimension/links/5fbe930c92851c933f5c29aa/Computation-of-the-Madelung-constant-for-hypercubic-crystal-structures-in-any-dimension.pdf?_sg%5B0%5D=0bVvCczEEai6qiFCPYDw_6I0x5pX3oIBcr0TIHrwiAiOuKnu-VpT0EfuLQbcNG34YP25sNjKV3Pz-9z2FAFUoA.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_sg%5B1%5D=ipqEz_CNkHZPsP3BqfBZRJ0_Qd2GVXutin-BXqfu6eo08PtFN26t5FCWgcf8ENiME3uFEy2Q0q6ghzSKckedGM9k6YepCrISWHlhXQmGRDs7.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_iepl=) 
+
 
 
 
