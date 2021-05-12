@@ -22,14 +22,14 @@ $ cd msmpb/code
 $ ./msmpb ../data/NaClN8 --a0 6 -M 8 --nu 8 | grep '"utotal"'
 "utotal" : -6.9902476878459758e+00,
 ```
-Dividing the total potential energy (*utotal*) by four (since there are eight atoms in our particle configuration) we get *-utotal/4 = -1.747561921961494* which matches to the Madelung constant published in [here](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_(Housecroft)/06%3A_Structures_and_energetics_of_metallic_and_ionic_solids/6.13%3A_Lattice_Energy_-_Estimates_from_an_Electrostatic_Model/6.13E%3A_Madelung_Constants).
+Dividing the total potential energy (*utotal*) by four (since there are eight atoms in our particle configuration) we get *-utotal/4 = -1.747561921961494* which matches to the Madelung constant (based on two-ions) published in [here](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_(Housecroft)/06%3A_Structures_and_energetics_of_metallic_and_ionic_solids/6.13%3A_Lattice_Energy_-_Estimates_from_an_Electrostatic_Model/6.13E%3A_Madelung_Constants).
 
 Similarly, we can use 64-atom version of NaCl stored in data/NaClN64. 
 ```
 $ ./msmpb ../data/NaClN64 --a0 64 -M 8 --nu 10 | grep '"utotal"'
 "utotal" : -5.5922067027770595e+01,
 ```
-Again if we we divide *-utotal/32 = 0.17475645946178311* which matches to the constants published [here](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_(Housecroft)/06%3A_Structures_and_energetics_of_metallic_and_ionic_solids/6.13%3A_Lattice_Energy_-_Estimates_from_an_Electrostatic_Model/6.13E%3A_Madelung_Constants) and [here](https://www2.cpfs.mpg.de/~kasinath/pqm/lecturenotes/lecture10/Kittel_Madelung_potential.pdf).
+Again if we we divide *-utotal/32 = 0.17475645946178311*, it matches to the constants published [here](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_(Housecroft)/06%3A_Structures_and_energetics_of_metallic_and_ionic_solids/6.13%3A_Lattice_Energy_-_Estimates_from_an_Electrostatic_Model/6.13E%3A_Madelung_Constants) and [here](https://www2.cpfs.mpg.de/~kasinath/pqm/lecturenotes/lecture10/Kittel_Madelung_potential.pdf).
 
 
 
