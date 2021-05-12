@@ -39,9 +39,25 @@ $ ./msmpb ../data/CsClN2 --a0 64   --nu 10   | grep '"utotal"'
 ```
 Since there are already two ions in CsClN2 data, *utotal* is the Madelung constant as it agrees with the published value [here (page 745)](https://www.researchgate.net/journal/Journal-of-Mathematical-Chemistry-1572-8897/publication/284219270_Computation_of_the_Madelung_constant_for_hypercubic_crystal_structures_in_any_dimension/links/5fbe930c92851c933f5c29aa/Computation-of-the-Madelung-constant-for-hypercubic-crystal-structures-in-any-dimension.pdf?_sg%5B0%5D=0bVvCczEEai6qiFCPYDw_6I0x5pX3oIBcr0TIHrwiAiOuKnu-VpT0EfuLQbcNG34YP25sNjKV3Pz-9z2FAFUoA.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_sg%5B1%5D=ipqEz_CNkHZPsP3BqfBZRJ0_Qd2GVXutin-BXqfu6eo08PtFN26t5FCWgcf8ENiME3uFEy2Q0q6ghzSKckedGM9k6YepCrISWHlhXQmGRDs7.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_iepl=) 
 
+Finally, let's use astrophysical simulation data provided in data/changaN30000 which is the customized version of [lambs.00200_subsamp_30K ](https://github.com/N-BodyShop/tests/blob/master/forces/lambs.00200_subsamp_30K) used in [ChaNGa](https://github.com/N-BodyShop/changa) simulation software. First run msmpb and check the first couple of calculated forces in msmpb.acc.
 
+```
+$ ./msmpb ../data/changaN30000 --a0 0.1 
+$ head -5 msmpb.acc 
+30000
+-8.1557529657209873      
+-0.6384774132223694      
+0.1918406388318572       
+0.4300412437354701       
+```
 
+For the sake of simplicity let's compare the first three force components published in [direct.acc](https://raw.githubusercontent.com/N-BodyShop/tests/master/forces/periodic/direct.acc). For more information about the structure of *.acc files, please check [Dataset](https://github.com/hkayabilisim/msmpb/wiki/Dataset).
 
+| MSM force               | [Direct force](https://raw.githubusercontent.com/N-BodyShop/tests/master/forces/periodic/direct.acc) | 
+| ----------------------- |:-------------:| 
+| -8.1557529657209873     | -8.1557925716460247  | 
+| -0.6384774132223694     | -0.63849000644412335 |  
+| 0.1918406388318572      | 0.19183805444542171  |   
 
 
 
