@@ -31,6 +31,13 @@ $ ./msmpb ../data/NaClN64 --a0 64 -M 8 --nu 10 | grep '"utotal"'
 ```
 Again if we we divide *-utotal/32 = 0.17475645946178311*, it matches to the constants published [here](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_(Housecroft)/06%3A_Structures_and_energetics_of_metallic_and_ionic_solids/6.13%3A_Lattice_Energy_-_Estimates_from_an_Electrostatic_Model/6.13E%3A_Madelung_Constants) and [here](https://www2.cpfs.mpg.de/~kasinath/pqm/lecturenotes/lecture10/Kittel_Madelung_potential.pdf).
 
+Similar to NaCl, Madelung constant for CsCl can be found
+
+```
+$ ./msmpb ../data/CsClN2 --a0 64   --nu 10   | grep '"utotal"'
+"utotal" : -2.0353615082744909e+00,
+```
+Since there are already two ions in CsClN2 data, *utotal* is the Madelung constant as it agrees with the published value [here](https://www.researchgate.net/journal/Journal-of-Mathematical-Chemistry-1572-8897/publication/284219270_Computation_of_the_Madelung_constant_for_hypercubic_crystal_structures_in_any_dimension/links/5fbe930c92851c933f5c29aa/Computation-of-the-Madelung-constant-for-hypercubic-crystal-structures-in-any-dimension.pdf?_sg%5B0%5D=0bVvCczEEai6qiFCPYDw_6I0x5pX3oIBcr0TIHrwiAiOuKnu-VpT0EfuLQbcNG34YP25sNjKV3Pz-9z2FAFUoA.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_sg%5B1%5D=ipqEz_CNkHZPsP3BqfBZRJ0_Qd2GVXutin-BXqfu6eo08PtFN26t5FCWgcf8ENiME3uFEy2Q0q6ghzSKckedGM9k6YepCrISWHlhXQmGRDs7.mOhH5xItNjJJwdM9VecXPpV8yfxG4WjiWLFfiOtueMb50fRD_G12yk22X3emo2pmHKTaHNiBQeNpu26az2BUmA&_iepl=)
 
 
 
